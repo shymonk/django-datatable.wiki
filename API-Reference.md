@@ -308,7 +308,7 @@ In order to define the model data source, customize attributes of the table, tab
 
     **Parameters:**
     * **text**: content of tag `<a>`, a unicode string or a *Accessor* instance.
-    * **viewname**: see [reverse](http://docs.djangoproject.com/en/dev/ref/urlresolvers/#django.core.urlresolvers.reverse)
+    * **viewname**: see [reverse](https://docs.djangoproject.com/en/1.9/ref/urlresolvers/#reverse)
     * **args**: *Accessor* instance that represents field name of model corresponded to the value that passed to the url pattern, see [reverse](http://docs.djangoproject.com/en/dev/ref/urlresolvers/#django.core.urlresolvers.reverse)
     * **kwargs**: key-value form for args
     * **urlconf**: see [reverse](http://docs.djangoproject.com/en/dev/ref/urlresolvers/#django.core.urlresolvers.reverse)
