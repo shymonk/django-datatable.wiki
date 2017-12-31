@@ -4,7 +4,7 @@
 
 
 ### Table Options
-In order to define the model data source, customize attributes of the table, table options provides a way to define global settings for table.
+In order to define the model data source and customize attributes of the table, table options provide a way to define global settings for table.
 
 * #### model
   The model class that binded to the table, the queryset contains all objects for this model will be used to render table by default. It is the basic form to offer the data source.
